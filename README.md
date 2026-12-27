@@ -1,7 +1,7 @@
 ### YO 👋
 
-![Github stats](https://github-stats-extended.vercel.app/api?username=acceleratorlastorder&show_icons=true&theme=radical)
-![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=acceleratorlastorder&layout=compact&theme=radical)
+![Accelerator's public GitHub stats](./profile/stats.svg)
+![Most used languages in public repositories](./profile/top-langs.svg)
 
 <!--
 **acceleratorlastorder/acceleratorlastorder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
